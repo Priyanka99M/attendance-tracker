@@ -1,0 +1,13 @@
+# Ignore virtual environment
+venv/
+
+# Ignore cache files
+__pycache__/
+
+# Ignore CSV reports
+reports/
+attendance.csv
+
+# macOS files
+.DS_Store
+
